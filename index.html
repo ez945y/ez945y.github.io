@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chen Yi-Zhong</title>
-  <meta name="description" content="Chen Yi-Zhong — M.S. Candidate at NTUT, researching safety layers for robot systems. Physical AI, digital twins, sim-to-real gap." />
+  <meta name="description" content="Chen Yi-Zhong (Mike) — robot deployment, maintenance, and safety research. Selected work across embedded systems, Physical AI, and Edge AI." />
   <meta property="og:title" content="Chen Yi-Zhong" />
-  <meta property="og:description" content="M.S. Candidate at NTUT · Physical AI Safety · Building DAM, a detachable action monitor for robot systems." />
+  <meta property="og:description" content="Chen Yi-Zhong (Mike) — robot deployment, maintenance, and safety research. Selected work across embedded systems, Physical AI, and Edge AI." />
   <meta property="og:image" content="https://lh3.googleusercontent.com/d/1Rt9OVWTmQqR9YCN33B_moV46egpeH24a" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -14,7 +14,7 @@
   <meta property="og:url" content="https://ez945y.github.io/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Chen Yi-Zhong" />
-  <meta name="twitter:description" content="M.S. Candidate at NTUT · Physical AI Safety · Building DAM, a detachable action monitor for robot systems." />
+  <meta name="twitter:description" content="Chen Yi-Zhong (Mike) — robot deployment, maintenance, and safety research. Selected work across embedded systems, Physical AI, and Edge AI." />
   <meta name="twitter:image" content="https://lh3.googleusercontent.com/d/1Rt9OVWTmQqR9YCN33B_moV46egpeH24a" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -773,14 +773,14 @@
           <span data-es>Chen Yi-Zhong</span>
         </div>
         <div class="hero-role">
-          <span data-en>M.S. Candidate · NTUT Information Security · New Taipei, Taiwan</span>
-          <span data-zh>台北科技大學資訊安全系碩士生 · 新北市，台灣</span>
-          <span data-es>Candidato a Máster · NTUT Seguridad de la Información · Nueva Taipei, Taiwán</span>
+          <span data-en>Robotics infrastructure &amp; safety · New Taipei, Taiwan</span>
+          <span data-zh>機器人基礎設施與安全研究 · 台灣新北</span>
+          <span data-es>Infraestructura y seguridad robótica · Nueva Taipei, Taiwán</span>
         </div>
         <p class="hero-bio">
-          <span data-en>Researching safety layers for robot systems — interested in Physical AI, digital twins, and the sim-to-real gap. Currently building DAM, a detachable action monitor that sits between any robot policy and its hardware.</span>
-          <span data-zh>研究機器人系統的安全層，對 Physical AI、數位孿生與模擬到真實的落差感興趣。目前在做 DAM，一個插在任何機器人策略與硬體之間的可拆卸動作監控器。</span>
-          <span data-es>Construyo sistemas robóticos seguros — investigando Physical AI, gemelos digitales y la brecha entre simulación y mundo real. Actualmente trabajando en DAM, una capa de seguridad desmontable para cualquier política robótica.</span>
+          <span data-en>I build tools to get robots ready, update them, and bring them back when something goes wrong. My research looks at what happens to learned robot behavior when safety rules change.</span>
+          <span data-zh>我做讓機器人完成設定、更新與故障恢復的工具，也研究安全規則改變後，學習型機器人的行為會受到什麼影響。</span>
+          <span data-es>Desarrollo herramientas para preparar, actualizar y recuperar robots. Mi investigación estudia cómo cambia el comportamiento aprendido de un robot cuando cambian las reglas de seguridad.</span>
         </p>
         <div class="hero-links">
           <a href="https://github.com/ez945y" target="_blank" class="hero-link">
@@ -805,10 +805,38 @@
 
     <!-- Projects -->
     <div class="section-label">
-      <span data-en>Projects</span><span data-zh>專案</span><span data-es>Proyectos</span>
+      <span data-en>Selected work</span><span data-zh>精選工作與研究</span><span data-es>Trabajo seleccionado</span>
     </div>
 
-    <!-- DAM — wide card with iframe -->
+    <div class="project-grid">
+      <div class="project-card wide" id="proj-deployment" onclick="toggleProject('proj-deployment')" role="button" tabindex="0" aria-expanded="false" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleProject('proj-deployment')}">
+        <div class="project-info">
+          <div class="project-status"><span data-en>Engineering · DeviceNexus</span>
+          <span data-zh>工程實作 · DeviceNexus</span>
+          <span data-es>Ingeniería · DeviceNexus</span></div>
+          <div class="project-title"><span data-en>Getting robots ready, and keeping them running</span>
+          <span data-zh>讓機器人準備就緒，持續運行</span>
+          <span data-es>Preparar robots y mantenerlos en funcionamiento</span></div>
+          <div class="project-desc"><span data-en>A replacement board needs an OS, firmware, applications, and configuration before it can get back to work. I work on provisioning and update tools that carry this setup to the device, including sites without internet access.</span>
+          <span data-zh>一塊替換用的板子，需要裝好系統、韌體、應用與設定，才能回到工作現場。我參與開發裝置初始化與更新工具，讓這些步驟也能在沒有網路的現場完成。</span>
+          <span data-es>Una placa de reemplazo necesita sistema operativo, firmware, aplicaciones y configuración antes de volver al trabajo. Desarrollo herramientas de preparación y actualización, también para lugares sin internet.</span></div>
+          <div class="project-chips"><span class="project-chip">Android / macOS</span><span class="project-chip">Rust</span><span class="project-chip">Embedded Linux</span><span class="project-chip">Offline OTA</span></div>
+          <div class="project-footer"><span class="project-action">Jetson · Raspberry Pi · x86 · MCU</span><span class="project-expand-hint"><span data-en>My contribution</span>
+          <span data-zh>參與的工作</span>
+          <span data-es>Mi contribución</span><i class="ti ti-plus"></i></span></div>
+        </div>
+        <div class="project-body"><div class="project-body-text">
+          <p><span data-en>I work across Android tablets and macOS, with shared Rust components for USB communication and flashing. This includes connecting the host tools to embedded Linux boards and MCU firmware workflows.</span>
+          <span data-zh>我參與 Android 平板與 macOS 工具開發，以共用的 Rust 元件處理 USB 通訊與燒錄，串接嵌入式 Linux 板子及 MCU 韌體流程。</span>
+          <span data-es>Trabajo en herramientas para tabletas Android y macOS, con componentes Rust compartidos para comunicación USB y flasheo de placas Linux y firmware de MCU.</span></p>
+          <p><span data-en>The update work covers OS images, Debian packages, containers, and firmware. My focus includes health checks and rollback: checking whether the system is ready to run after an update, and recovering when it is not.</span>
+          <span data-zh>更新涵蓋 OS 映像、Debian 套件、容器與韌體。我也參與健康檢查與回退機制，確認更新後系統能否運行，以及失敗時如何恢復。</span>
+          <span data-es>Las actualizaciones abarcan imágenes del SO, paquetes Debian, contenedores y firmware. También trabajo en comprobaciones de estado y mecanismos de reversión para verificar y recuperar el sistema tras una actualización.</span></p>
+        </div></div>
+      </div>
+    </div>
+
+    <!-- Safety research and earlier coordination demo -->
     <div class="project-grid">
       <div class="project-card wide" id="proj-dam" onclick="toggleProject('proj-dam')">
         <div class="project-media">
@@ -826,15 +854,15 @@
             <span data-en>Ongoing</span><span data-zh>進行中</span><span data-es>En curso</span>
           </div>
           <div class="project-title">
-            <span data-en>Detachable Action Monitor (DAM)</span>
-            <span data-zh>可拆卸動作監控器（DAM）</span>
-            <span data-es>Monitor de Acción Desmontable (DAM)</span>
-          </div>
+          <span data-en>Robot behavior under safety constraints</span>
+          <span data-zh>安全限制下的機器人行為</span>
+          <span data-es>Comportamiento robótico bajo restricciones de seguridad</span>
+        </div>
           <div class="project-desc">
-            <span data-en>A safety layer inserted between any robot policy and its hardware. Intercepts every proposed action through an L0–L4 guard stack — without modifying the model or hardware drivers.</span>
-            <span data-zh>插在任何機器人策略與硬體之間的安全層，透過 L0–L4 防護堆疊攔截每個提議動作，完全不修改模型或硬體驅動程式。</span>
-            <span data-es>Una capa de seguridad entre cualquier política robótica y el hardware. Intercepta cada acción propuesta a través de un stack de guardia L0–L4 — sin modificar el modelo ni los drivers.</span>
-          </div>
+          <span data-en>What changes when a robot trained to navigate is asked to keep more distance from obstacles? I study how a CBF safety filter changes its commands, movement, and ability to reach the goal.</span>
+          <span data-zh>當學會導航的機器人被要求離障礙物更遠，會發生什麼事？我研究 CBF 安全過濾器如何改變策略指令、實際移動與抵達目標的結果。</span>
+          <span data-es>¿Qué cambia cuando un robot entrenado para navegar debe mantener más distancia de los obstáculos? Estudio cómo un filtro CBF modifica sus órdenes, movimiento y llegada a la meta.</span>
+        </div>
           <div class="project-chips">
             <span class="project-chip">ROS2</span>
             <span class="project-chip">C++</span>
@@ -856,16 +884,12 @@
         </div>
         <div class="project-body">
           <div class="project-body-text">
-            <p>
-              <span data-en>The clip above is a multi-robot coordination demo using Control Barrier Functions. Safe behaviors — yielding, sidestepping, passing — emerge purely from optimization constraints, with no hand-coded rules and no communication between robots.</span>
-              <span data-zh>上方影片是使用控制障礙函數（CBF）的多機器人協調展示。讓路、閃避、穿越等安全行為，純粹從最佳化約束中自然浮現——不需要手寫規則，機器人之間也無需溝通。</span>
-              <span data-es>El clip de arriba es una demo de coordinación multi-robot usando Control Barrier Functions. Los comportamientos seguros — ceder el paso, esquivar, cruzar — emergen puramente de restricciones de optimización, sin reglas codificadas ni comunicación entre robots.</span>
-            </p>
-            <p>
-              <span data-en>DAM also includes a sensor validation layer: checking whether incoming data is consistent and plausible before any action is taken. Strong light can blind a vision system; ultrasonic resonance can confuse an IMU — a perfect model still fails if its inputs are compromised.</span>
-              <span data-zh>DAM 也包含感測器驗證層：在採取任何動作之前，先確認輸入數據是否一致且合理。強光可使視覺失盲，超音波共振可干擾 IMU——就算模型本身完美，輸入被汙染就會失敗。</span>
-              <span data-es>DAM también incluye una capa de validación de sensores: verifica si los datos entrantes son consistentes y plausibles antes de que se tome alguna acción. La luz intensa puede cegar la visión; la resonancia ultrasónica puede confundir un IMU — un modelo perfecto falla si sus entradas están comprometidas.</span>
-            </p>
+            <p><span data-en>The video shows an earlier multi-robot CBF coordination demo. My navigation study uses a mobile robot in a simulated warehouse, comparing speed limiting with CBF filtering across safety distances, goal positions, and approach directions.</span>
+          <span data-zh>影片是較早的多機器人 CBF 協調展示。導航研究則使用模擬倉庫中的移動機器人，對照限速與 CBF 過濾，分析安全距離、目標位置及接近方向帶來的差異。</span>
+          <span data-es>El video muestra una demo anterior de coordinación multi-robot con CBF. El estudio de navegación compara límites de velocidad y filtrado CBF en un almacén simulado, variando distancias, metas y direcciones de aproximación.</span></p>
+            <p><span data-en>I compare the policy command, filtered command, solver status, and actual movement to examine why some runs stop short of the goal. A related project, RSMF (formerly DAM), monitors robot actions at runtime and records failure samples for later analysis.</span>
+          <span data-zh>我對照策略指令、過濾後指令、求解狀態與實際移動，檢查部分回合為何停在目標之外。另一項相關研究 RSMF（前稱 DAM），則在執行時監控機器人動作，並收集失敗樣本供後續分析。</span>
+          <span data-es>Comparo órdenes de la política, órdenes filtradas, estado del solver y movimiento real para estudiar por qué algunas ejecuciones se detienen antes de la meta. Otro proyecto relacionado, RSMF (antes DAM), supervisa acciones y registra muestras de fallos para su análisis.</span></p>
           </div>
         </div>
       </div>
@@ -1439,23 +1463,51 @@
       </div>
 
       <div class="about-prose">
-        <p>
-          <span data-en>I'm a master's student in Information Security at <a href="https://www.ntut.edu.tw" target="_blank">NTUT</a>, working on robot safety, digital twins, and the sim-to-real pipeline with NVIDIA Isaac Sim / Lab.</span>
-          <span data-zh>我是<a href="https://www.ntut.edu.tw" target="_blank">台北科技大學</a>資訊安全系的碩士生，研究機器人安全、數位孿生，以及使用 NVIDIA Isaac Sim / Lab 的模擬到真實管線。</span>
-          <span data-es>Soy estudiante de máster en Seguridad de la Información en la <a href="https://www.ntut.edu.tw" target="_blank">NTUT</a>, trabajando en seguridad robótica, gemelos digitales y el pipeline sim-to-real con NVIDIA Isaac Sim / Lab.</span>
-        </p>
-        <p>
-          <span data-en>Before robotics, I worked at Taiwan Mobile — building a RAG-based code assistant, doing Gaussian Splatting research, and running QA automation for the M+ app. Currently at Brinno working on Edge AI and device management.</span>
-          <span data-zh>在投入機器人研究之前，我在台灣大哥大實習，建構 RAG 程式碼助理、做 Gaussian Splatting 研究，以及為 M+ App 開發 QA 自動化測試。目前在 Brinno 從事邊緣 AI 與設備管理的工作。</span>
-          <span data-es>Antes de la robótica, trabajé en Taiwan Mobile — construyendo un asistente de código RAG, haciendo investigación en Gaussian Splatting y ejecutando automatización QA para la app M+. Actualmente en Brinno en Edge AI y gestión de dispositivos.</span>
-        </p>
-        <p>
-          <span data-en>Figuring out why something doesn't transfer cleanly from sim to real — that's half the fun. There's a line I keep coming back to: "Insight builds with accumulation, and wisdom is forged each night."</span>
-          <span data-zh>搞清楚是為什麼，本身就是一件很好玩的事。我很喜歡這句話：「洞察由積累而生，智慧於每夜錘鍊。」</span>
-          <span data-es>Descubrir por qué algo no se transfiere limpiamente del sim a la realidad — eso es la mitad de la diversión. Hay una frase a la que siempre vuelvo: "La perspicacia se construye con la acumulación, y la sabiduría se forja cada noche."</span>
-        </p>
+        <p><span data-en>I like working through the steps between software running on a computer and a robot being ready to use. That takes me across application code, embedded systems, and the tools people use to set up and maintain devices.</span>
+          <span data-zh>我喜歡處理從程式能執行，到機器人能實際使用之間的那些步驟。工作因此橫跨應用程式、嵌入式系統，以及人們用來設定與維護裝置的工具。</span>
+          <span data-es>Me gusta trabajar en los pasos que van desde ejecutar software hasta tener un robot listo para usar. Esto me lleva al código de aplicaciones, sistemas embebidos y herramientas de preparación y mantenimiento.</span></p>
+        <p><span data-en>At DeviceNexus, I work on provisioning, updates, and recovery. Alongside that, I am a master’s student in Information Security at NTUT, studying how safety constraints affect learned robot behavior. Both keep me looking closely at what a system actually does once it is running.</span>
+          <span data-zh>目前我在 DeviceNexus 參與裝置初始化、更新與恢復，也在北科大資訊安全碩士班研究安全限制對學習型機器人行為的影響。這兩部分都讓我持續關注系統開始運行後，實際發生了什麼。</span>
+          <span data-es>En DeviceNexus trabajo en preparación, actualizaciones y recuperación. También estudio una maestría en Seguridad de la Información en NTUT, investigando cómo las restricciones de seguridad afectan al comportamiento aprendido de robots. Ambos trabajos me llevan a observar lo que el sistema hace al funcionar.</span></p>
+        <p><span data-en>My background is in software development. At Brinno, I connected model training and edge deployment with a web platform. Before that, I worked on code assistance and test automation at Taiwan Mobile. I still enjoy following a problem across these different parts of a system.</span>
+          <span data-zh>我的起點是軟體開發。在 Brinno，我將模型訓練與邊緣部署串接到網頁平台；更早在台灣大哥大參與程式碼助理與測試自動化。沿著問題去理解系統不同部分如何連動，仍然是我喜歡的工作方式。</span>
+          <span data-es>Mi experiencia comenzó en desarrollo de software. En Brinno conecté entrenamiento de modelos y despliegue en el edge con una plataforma web. Antes trabajé en asistencia de código y automatización de pruebas en Taiwan Mobile. Me sigue gustando seguir un problema por las distintas partes de un sistema.</span></p>
       </div>
 
+      <div class="about-h">
+        <span data-en>Experience</span><span data-zh>經歷</span><span data-es>Experiencia</span>
+      </div>
+      <div class="plain-exp">
+        <div class="plain-exp-row">
+          <span class="plain-date"><span class="now-dot">●</span>Mar 2026 – <span data-en>Now</span><span data-zh>至今</span><span data-es>Hoy</span></span>
+          <span><div class="plain-role">Forward Deployed Engineer, DeviceNexus</div><div class="plain-co"><span data-en>Robot provisioning, updates &amp; recovery</span>
+          <span data-zh>機器人初始化、更新與恢復</span>
+          <span data-es>Preparación, actualización y recuperación de robots</span></div></span>
+        </div>
+        <div class="plain-exp-row">
+          <span class="plain-date">Nov 2024 – Jun 2026</span>
+          <span>
+            <div class="plain-role"><span data-en>Full Stack Engineer, Brinno</span><span data-zh>全端工程師，Brinno</span><span data-es>Ingeniero Full Stack, Brinno</span></div>
+            <div class="plain-co"><span data-en>Industry-academia internship · Edge AI platform</span>
+          <span data-zh>產學合作實習 · Edge AI 平台</span>
+          <span data-es>Prácticas academia-empresa · Plataforma Edge AI</span></div>
+          </span>
+        </div>
+        <div class="plain-exp-row">
+          <span class="plain-date">2023 – 2024</span>
+          <span>
+            <div class="plain-role"><span data-en>PoC Engineer, Taiwan Mobile</span><span data-zh>概念驗證工程師，台灣大哥大</span><span data-es>Ingeniero PoC, Taiwan Mobile</span></div>
+            <div class="plain-co"><span data-en>Internship · Monthly Honor Award · Kepler GM Bonus</span><span data-zh>實習 · 月度榮耀獎 · 克卜勒總經理加碼獎</span><span data-es>Prácticas · Premio Mensual · Bono GM Kepler</span></div>
+          </span>
+        </div>
+        <div class="plain-exp-row">
+          <span class="plain-date">2023</span>
+          <span>
+            <div class="plain-role"><span data-en>QA Automation Engineer, Taiwan Mobile</span><span data-zh>QA 自動化工程師，台灣大哥大</span><span data-es>Ingeniero QA, Taiwan Mobile</span></div>
+            <div class="plain-co"><span data-en>Internship</span><span data-zh>實習</span><span data-es>Prácticas</span></div>
+          </span>
+        </div>
+      </div>
 
       <div class="about-h">
         <span data-en>Education</span><span data-zh>學歷</span><span data-es>Educación</span>
@@ -1471,33 +1523,6 @@
           <span class="plain-date">2020 – 2024</span>
           <span>
             <div class="plain-role"><span data-en>B.S. Information and Finance Management, NTUT</span><span data-zh>資訊與財務管理學士，台北科技大學</span><span data-es>Grado en Gestión de Información y Finanzas, NTUT</span></div>
-          </span>
-        </div>
-      </div>
-
-      <div class="about-h">
-        <span data-en>Experience</span><span data-zh>經歷</span><span data-es>Experiencia</span>
-      </div>
-      <div class="plain-exp">
-        <div class="plain-exp-row">
-          <span class="plain-date"><span class="now-dot">●</span>2024 – <span data-en>Now</span><span data-zh>至今</span><span data-es>Hoy</span></span>
-          <span>
-            <div class="plain-role"><span data-en>Full Stack Engineer, Brinno</span><span data-zh>全端工程師，Brinno</span><span data-es>Ingeniero Full Stack, Brinno</span></div>
-            <div class="plain-co"><span data-en>Internship</span><span data-zh>實習</span><span data-es>Prácticas</span></div>
-          </span>
-        </div>
-        <div class="plain-exp-row">
-          <span class="plain-date">2023 – 2024</span>
-          <span>
-            <div class="plain-role"><span data-en>PoC Engineer, Taiwan Mobile</span><span data-zh>概念驗證工程師，台灣大哥大</span><span data-es>Ingeniero PoC, Taiwan Mobile</span></div>
-            <div class="plain-co"><span data-en>Internship · Monthly Honor Award · Kepler GM Bonus</span><span data-zh>實習 · 月度榮耀獎 · 克卜勒總經理加碼獎</span><span data-es>Prácticas · Premio Mensual · Bono GM Kepler</span></div>
-          </span>
-        </div>
-        <div class="plain-exp-row">
-          <span class="plain-date">2023</span>
-          <span>
-            <div class="plain-role"><span data-en>QA Automation Engineer, Taiwan Mobile</span><span data-zh>QA 自動化工程師，台灣大哥大</span><span data-es>Ingeniero QA, Taiwan Mobile</span></div>
-            <div class="plain-co"><span data-en>Internship</span><span data-zh>實習</span><span data-es>Prácticas</span></div>
           </span>
         </div>
       </div>
@@ -1667,7 +1692,9 @@
   }
 
   function toggleProject(id) {
-    document.getElementById(id).classList.toggle('open');
+    const card = document.getElementById(id);
+    card.classList.toggle('open');
+    if (card.hasAttribute('aria-expanded')) card.setAttribute('aria-expanded', String(card.classList.contains('open')));
   }
 
   function openNote(id, e) {

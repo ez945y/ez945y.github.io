@@ -1,36 +1,19 @@
-# Hi, I'm Mike (Chen Yi-Zhong)
+# Mike Chen · 陳一中
 
-M.S. Candidate in Information Security at NTUT · New Taipei, Taiwan  
-Researching safety layers for robot systems — Physical AI, digital twins, and the sim-to-real gap.
+I work on the steps that get a robot ready to use: provisioning, updates, maintenance, and recovery. Alongside that, I study how safety constraints affect learned robot behavior.
 
-**[Visit My Website](https://ez945y.github.io/)**
+[Selected work and notes](https://ez945y.github.io/)
 
----
+## Current work
 
-### What I'm building
+- **DeviceNexus · Forward Deployed Engineer** — Android and macOS provisioning tools, embedded Linux and MCU integration, and online/offline updates with health checks and rollback.
+- **NTUT · M.S. student in Information Security** — studying how CBF safety filtering changes navigation commands and task outcomes.
+- **[RSMF (formerly DAM)](https://github.com/ez945y/DAM)** — runtime monitoring of robot actions and collection of failure samples for analysis.
 
-**[DAM — Detachable Action Monitor](https://github.com/ez945y/DAM)**  
-Open-source middleware that sits between any robot policy and its hardware.  
-Intercepts every proposed action through an L0–L4 guard stack — without modifying the model or drivers.  
-`ROS2` `C++` `Isaac Sim` `CBF` `Physical AI Safety`
+## Earlier work
 
-**[Robot Learning Journal](https://github.com/ez945y/ISAAC_LAB_ROBOT_TRAINING)**  
-Experiments with RL, imitation learning, and digital twins using Isaac Lab and LeRobot — documented as a living log.  
-`Isaac Lab` `LeRobot` `RL / IL`
+At Brinno, I connected low-power NPU model training and deployment with a web platform shown at Embedded World, Computex, and IBC. At Taiwan Mobile, I worked on a code assistant, Gaussian Splatting research, and QA automation.
 
----
+## Contact
 
-### Background
-
-- **Brinno** — Edge NPU image recognition platform, exhibited at Embedded World & Computex
-- **Taiwan Mobile** — RAG-based code assistant, Gaussian Splatting research, QA automation for M+ app
-
----
-
-### Reach me
-
-Always happy to chat — about robotics, projects, or just meet new people. If there's a chance to work together, even better.
-
-- **Email**: ez945y@gmail.com
-- **LinkedIn**: [mikechenyz](https://www.linkedin.com/in/mikechenyz/)
-- **GitHub**: [ez945y](https://github.com/ez945y)
+[Email](mailto:ez945y@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mikechenyz/) · [GitHub](https://github.com/ez945y)
