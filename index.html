@@ -27,11 +27,11 @@
       --orange:      #C47328;   /* toned-down, less neon */
       --orange-pale: #F2E8D8;   /* warm cream for subtle highlights */
       --ink:    #16160E;
-      --ink2:   #3A3A28;
-      --ink3:   #7A7A5C;
+      --ink2:   #35382F;
+      --ink3:   #575D50;
       --bg:     #F4F5F1;
       --line:   #DCDDD6;
-      --col:    860px;
+      --col:    1100px;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -66,7 +66,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      padding: 1.25rem 0;
+      padding: 0.85rem 0;
       border-bottom: 1px solid var(--line);
       background: rgba(244, 245, 241, 0.88);
       backdrop-filter: blur(10px);
@@ -100,7 +100,7 @@
       gap: 1.5rem;
     }
     .h-nav-link {
-      font-size: 13px;
+      font-size: 15px;
       color: var(--ink3);
       text-decoration: none;
       background: none;
@@ -146,43 +146,44 @@
 
     /* Hero */
     .hero {
-      padding: 4rem 0 3.5rem;
+      padding: 4.5rem 0 3.5rem;
       border-bottom: 1px solid var(--line);
       display: grid;
-      grid-template-columns: 1fr 200px;
-      gap: 2rem;
-      align-items: end;
+      grid-template-columns: minmax(0, 1fr) 180px;
+      gap: 3rem;
+      align-items: start;
     }
     .hero-name {
-      font-size: 36px;
-      font-weight: 400;
-      letter-spacing: -0.02em;
+      font-size: clamp(54px, 7.5vw, 88px);
+      font-weight: 500;
+      letter-spacing: -0.04em;
       color: var(--ink);
-      line-height: 1.1;
-      margin-bottom: 0.5rem;
+      line-height: 1.02;
+      margin-bottom: 1rem;
     }
     body.lang-zh .hero-name { font-family: 'Zen Kaku Gothic New', sans-serif; letter-spacing: 0.04em; }
     .hero-role {
-      font-size: 13.5px;
+      font-size: 15px;
       color: var(--orange);
-      margin-bottom: 1.25rem;
-      letter-spacing: 0.04em;
+      margin-bottom: 2.5rem;
+      letter-spacing: 0;
     }
     .hero-bio {
-      font-size: 15px;
+      font-size: 18px;
       color: var(--ink2);
-      font-weight: 300;
-      line-height: 1.75;
-      max-width: 520px;
+      font-weight: 400;
+      line-height: 1.65;
+      max-width: 58ch;
+      letter-spacing: 0;
     }
     .hero-links {
       display: flex;
-      gap: 1.25rem;
+      gap: 1rem 1.75rem;
       margin-top: 1.75rem;
       flex-wrap: wrap;
     }
     .hero-link {
-      font-size: 12.5px;
+      font-size: 14px;
       color: var(--ink3);
       text-decoration: none;
       display: inline-flex;
@@ -195,8 +196,8 @@
 
     /* avatar box */
     .hero-avatar {
-      width: 160px;
-      height: 160px;
+      width: 180px;
+      height: 180px;
       border-radius: 4px;
       background: var(--line);
       border: 1px solid var(--line);
@@ -220,11 +221,11 @@
 
     /* ── PROJECTS SECTION ── */
     .section-label {
-      font-size: 11px;
-      letter-spacing: 0.14em;
+      font-size: 12px;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--ink3);
-      padding: 2.75rem 0 1.5rem;
+      padding: 3rem 0 1.5rem;
       display: flex;
       align-items: center;
       gap: 0.55rem;
@@ -243,11 +244,11 @@
 
     .project-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1.5px;
       background: var(--line);
       border: 1px solid var(--line);
-      margin-bottom: 1.5px;
+      margin-bottom: 1rem;
     }
     .project-card {
       background: var(--bg);
@@ -304,13 +305,13 @@
     }
 
     .project-info {
-      padding: 1.25rem 1.5rem 1.5rem;
+      padding: 2rem;
     }
     .project-status {
-      font-size: 11px;
+      font-size: 12px;
       color: var(--green-dim);
       letter-spacing: 0.06em;
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.75rem;
       display: flex;
       align-items: center;
       gap: 5px;
@@ -325,25 +326,27 @@
     @keyframes blink { 0%,100%{opacity:1;} 50%{opacity:0.25;} }
 
     .project-title {
-      font-size: 17px;
+      font-size: 28px;
       font-weight: 500;
       color: var(--ink);
-      line-height: 1.3;
-      margin-bottom: 0.6rem;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      letter-spacing: -0.015em;
     }
     body.lang-zh .project-title { font-family: 'Zen Kaku Gothic New', sans-serif; }
 
     .project-desc {
-      font-size: 13px;
-      color: var(--ink3);
-      font-weight: 300;
+      font-size: 17px;
+      color: var(--ink2);
+      font-weight: 400;
       line-height: 1.7;
-      margin-bottom: 1rem;
+      margin-bottom: 1.5rem;
+      max-width: 66ch;
     }
 
     .project-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 1rem; }
     .project-chip {
-      font-size: 10.5px;
+      font-size: 12px;
       padding: 2px 7px;
       border: 1px solid var(--line);
       color: var(--ink3);
@@ -356,7 +359,7 @@
     }
     .project-actions { display: flex; gap: 1rem; }
     .project-action {
-      font-size: 12px;
+      font-size: 14px;
       color: var(--green);
       text-decoration: none;
       display: inline-flex;
@@ -366,7 +369,7 @@
     .project-action i { font-size: 14px; }
     .project-action:hover { text-decoration: underline; text-underline-offset: 2px; }
     .project-expand-hint {
-      font-size: 11px;
+      font-size: 13px;
       color: var(--ink3);
       display: flex;
       align-items: center;
@@ -378,16 +381,16 @@
     /* expanded body */
     .project-body {
       display: none;
-      padding: 0 1.5rem 1.75rem;
+      padding: 0 2rem 2rem;
       border-top: 1px solid var(--line);
       margin-top: 0.5rem;
     }
     .project-card.open .project-body { display: block; }
     .project-body-text {
-      font-size: 13.5px;
+      font-size: 17px;
       color: var(--ink2);
-      font-weight: 300;
-      line-height: 1.85;
+      font-weight: 400;
+      line-height: 1.75;
       padding-top: 1.25rem;
     }
     .project-body-text p + p { margin-top: 0.9em; }
@@ -396,10 +399,10 @@
     .writing-list { margin-bottom: 4rem; }
     .writing-row {
       display: grid;
-      grid-template-columns: 60px 1fr 90px;
+      grid-template-columns: 80px minmax(0, 1fr) 130px;
       gap: 0 1rem;
       align-items: baseline;
-      padding: 0.9rem 0;
+      padding: 1.5rem 0;
       border-top: 1px solid var(--line);
       cursor: pointer;
       transition: background 0.1s;
@@ -409,14 +412,14 @@
     .writing-row:hover .writing-title { color: var(--green); }
     .writing-date { font-size: 12px; color: var(--ink3); font-variant-numeric: tabular-nums; }
     .writing-title {
-      font-size: 14px;
+      font-size: 21px;
       color: var(--ink);
       font-weight: 400;
       transition: color 0.15s;
     }
     body.lang-zh .writing-title { font-family: 'Zen Kaku Gothic New', sans-serif; }
     .writing-tag {
-      font-size: 11px;
+      font-size: 12px;
       color: var(--ink3);
       text-align: right;
     }
@@ -442,8 +445,13 @@
        NOTES VIEW (full blog list)
     ══════════════════════════════════════ */
     .blog-intro {
-      padding: 0 0 1.5rem;
-      max-width: 540px;
+      padding: 0 0 1.25rem;
+      max-width: none;
+      display: flex;
+      align-items: baseline;
+      gap: 1rem 2rem;
+      border-bottom: 1px solid var(--line);
+      flex-wrap: wrap;
     }
     .blog-intro-sub {
       font-size: 13px;
@@ -451,13 +459,13 @@
       margin-bottom: 0.3rem;
     }
     .blog-intro-line {
-      font-size: 14.5px;
+      font-size: 16px;
       color: var(--ink2);
-      font-weight: 300;
-      line-height: 1.65;
+      font-weight: 400;
+      line-height: 1.5;
     }
 
-    .year-group { margin-top: 2.5rem; }
+    .year-group { margin-top: 1.25rem; }
     .year-label {
       font-size: 11px;
       color: var(--ink3);
@@ -474,32 +482,44 @@
       background: var(--line);
     }
 
-    .post-row { border-bottom: 1px solid var(--line); }
+    .post-row {
+      --post-date-width: 70px;
+      --post-gap: 1rem;
+      --post-toggle-width: 16px;
+      border-bottom: 1px solid var(--line);
+    }
     .post-summary {
-      padding: 1.1rem 0;
+      padding: 1.25rem 0;
       cursor: pointer;
       display: grid;
-      grid-template-columns: 60px 1fr auto;
-      gap: 0 1rem;
+      grid-template-columns: var(--post-date-width) minmax(0, 1fr) var(--post-toggle-width);
+      gap: 0 var(--post-gap);
       align-items: baseline;
+    }
+    .post-title > .live-dot {
+      position: absolute;
+      left: -14px;
+      top: 0.65em;
     }
     .post-summary:hover .post-title { color: var(--green); }
     .post-date { font-size: 12px; color: var(--ink3); letter-spacing: 0.04em; padding-top: 2px; font-variant-numeric: tabular-nums; }
     .post-title {
-      font-size: 15px;
+      position: relative;
+      font-size: clamp(23px, 2.8vw, 30px);
       font-weight: 500;
       color: var(--ink);
-      line-height: 1.4;
+      line-height: 1.3;
       transition: color 0.15s;
+      letter-spacing: -0.025em;
     }
     body.lang-zh .post-title { font-family: 'Zen Kaku Gothic New', sans-serif; letter-spacing: 0.04em; }
     .post-excerpt {
       grid-column: 2;
-      font-size: 13px;
-      color: var(--ink3);
-      line-height: 1.6;
-      margin-top: 2px;
-      font-weight: 300;
+      font-size: 17px;
+      color: var(--ink2);
+      line-height: 1.5;
+      margin-top: 0.5rem;
+      font-weight: 400;
     }
     .post-toggle {
       grid-column: 3;
@@ -511,15 +531,15 @@
     .post-row.open .post-toggle { transform: rotate(45deg); color: var(--green); }
     .post-body {
       display: none;
-      padding: 0 0 2rem 72px;
+      padding: 0 calc(var(--post-toggle-width) + var(--post-gap)) 2rem calc(var(--post-date-width) + var(--post-gap));
     }
     .post-row.open .post-body { display: block; }
     .post-body-text {
-      font-size: 14px;
+      font-size: 18px;
       color: var(--ink2);
-      line-height: 1.85;
-      font-weight: 300;
-      margin-bottom: 1.25rem;
+      line-height: 1.65;
+      font-weight: 400;
+      margin-bottom: 1rem;
     }
     .post-body-text p + p { margin-top: 0.9em; }
 
@@ -575,20 +595,22 @@
 
     /* ── SHARED VIEW HEADER ── */
     .view-heading {
-      font-size: 22px;
-      font-weight: 400;
+      font-size: clamp(36px, 4vw, 48px);
+      font-weight: 500;
       color: var(--ink);
-      letter-spacing: -0.01em;
-      padding: 0.75rem 0 1.25rem;
-      border-bottom: 1px solid var(--line);
-      margin-bottom: 1.5rem;
+      letter-spacing: -0.05em;
+      padding: 0;
+      border-bottom: none;
+      margin-bottom: 0;
+      line-height: 1.05;
     }
     body.lang-zh .view-heading { font-family: 'Zen Kaku Gothic New', sans-serif; letter-spacing: 0.04em; }
     .view-subhead {
       display: flex;
       align-items: baseline;
       gap: 0.75rem;
-      margin-bottom: 2rem;
+      margin-bottom: 0;
+      font-size: 16px;
     }
     .view-subhead-name {
       font-size: 15px;
@@ -610,25 +632,25 @@
       margin-bottom: 2.25rem;
     }
     .about-prose {
-      font-size: 14px;
+      font-size: 18px;
       color: var(--ink2);
-      line-height: 1.85;
-      font-weight: 300;
-      margin-bottom: 2.5rem;
+      line-height: 1.6;
+      font-weight: 400;
+      margin-bottom: 1.5rem;
     }
     body.lang-zh .about-prose { font-weight: 400; font-size: 15px; }
-    .about-prose p + p { margin-top: 1em; }
+    .about-prose p + p { margin-top: 0.7em; }
     .about-prose a { color: var(--green); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.15s; }
     .about-prose a:hover { border-color: var(--green); }
 
     .about-h {
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 500;
       letter-spacing: 0.06em;
       text-transform: uppercase;
       color: var(--ink);
-      margin-bottom: 1rem;
-      margin-top: 2.25rem;
+      margin-bottom: 0.75rem;
+      margin-top: 1.75rem;
     }
     body.lang-zh .about-h { text-transform: none; letter-spacing: 0.04em; }
 
@@ -642,7 +664,7 @@
       font-size: 13px;
     }
     .plain-exp-row:last-child { border-bottom: 1px solid var(--line); }
-    .plain-date { color: var(--ink3); font-weight: 300; padding-top: 1px; }
+    .plain-date { color: var(--ink3); font-weight: 400; padding-top: 1px; }
     .plain-role { color: var(--ink); font-weight: 400; }
     .plain-co { color: var(--ink3); font-size: 12px; margin-top: 1px; }
     .now-dot { color: var(--orange); margin-right: 4px; }
@@ -686,7 +708,7 @@
       border-left: 2px solid var(--green);
       font-size: 14px;
       color: var(--ink2);
-      font-weight: 300;
+      font-weight: 400;
       font-style: italic;
       line-height: 1.75;
     }
@@ -728,7 +750,59 @@
       .writing-row { grid-template-columns: 48px 1fr; }
       .writing-tag { display: none; }
       .plain-exp-row { grid-template-columns: 80px 1fr; }
-      .post-summary { grid-template-columns: 48px 1fr auto; }
+      .post-row { --post-date-width: 44px; --post-gap: 0.75rem; }
+    }
+    #view-about > .col, #view-notes > .col { padding-top: 1.75rem; }
+    .page-masthead {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.75rem 2rem;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--line);
+    }
+    /* Emphasis belongs to names, lead statements, and project titles. */
+    .hero-lead {
+      font-size: clamp(25px, 2.8vw, 34px);
+      font-weight: 400;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+      max-width: 34ch;
+      margin-bottom: 1rem;
+    }
+    .project-card.wide .project-title { font-size: clamp(28px, 3.3vw, 38px); max-width: 30ch; }
+    .about-view { max-width: 900px; }
+    .about-prose, .project-body-text, .post-body-text { overflow-wrap: break-word; }
+    body.lang-zh .about-prose { font-size: 18px; }
+    .plain-exp-row { grid-template-columns: 150px minmax(0, 1fr); font-size: 17px; }
+    .plain-date, .plain-co, .lang-row-plain span:last-child { font-size: 14px; }
+    .plain-role { font-size: 18px; }
+    .writing-date, .post-date, .see-all { font-size: 13px; }
+    .about-link { font-size: 15px; }
+    .lang-btn, .lang-row { font-size: 13px; }
+    @media (max-width: 800px) {
+      .hero { grid-template-columns: minmax(0, 1fr) 140px; gap: 2rem; }
+      .hero-avatar { width: 140px; height: 140px; }
+      .project-grid { grid-template-columns: 1fr; }
+      .project-info { padding: 1.75rem; }
+      .project-body { padding: 0 1.75rem 1.75rem; }
+    }
+    @media (max-width: 640px) {
+      .col, .header-inner, .footer-inner { padding-left: 1.25rem; padding-right: 1.25rem; }
+      .header-right { gap: 1rem; flex-wrap: wrap; }
+      .hero { grid-template-columns: 1fr; padding: 3rem 0; }
+      .hero-avatar { display: none; }
+      .hero-name { font-size: clamp(48px, 12vw, 68px); }
+      .hero-role { font-size: 14px; margin-bottom: 1.75rem; }
+      .hero-lead { font-size: 27px; }
+      .hero-bio { font-size: 17px; }
+      .project-footer { flex-wrap: wrap; gap: 1rem; }
+      .writing-row { grid-template-columns: 52px minmax(0, 1fr); }
+      .writing-title { font-size: 19px; }
+      .post-row { --post-date-width: 44px; --post-gap: 0.75rem; }
+      .plain-exp-row { grid-template-columns: 1fr; gap: 0.5rem; }
+      .about-prose, body.lang-zh .about-prose { font-size: 18px; }
     }
   </style>
 </head>
@@ -777,10 +851,15 @@
           <span data-zh>機器人基礎設施與安全研究 · 台灣新北</span>
           <span data-es>Infraestructura y seguridad robótica · Nueva Taipei, Taiwán</span>
         </div>
+        <p class="hero-lead">
+          <span data-en>I build tools to get robots ready, update them, and bring them back when something goes wrong.</span>
+          <span data-zh>我做讓機器人完成設定、更新與故障恢復的工具。</span>
+          <span data-es>Desarrollo herramientas para preparar, actualizar y recuperar robots.</span>
+        </p>
         <p class="hero-bio">
-          <span data-en>I build tools to get robots ready, update them, and bring them back when something goes wrong. My research looks at what happens to learned robot behavior when safety rules change.</span>
-          <span data-zh>我做讓機器人完成設定、更新與故障恢復的工具，也研究安全規則改變後，學習型機器人的行為會受到什麼影響。</span>
-          <span data-es>Desarrollo herramientas para preparar, actualizar y recuperar robots. Mi investigación estudia cómo cambia el comportamiento aprendido de un robot cuando cambian las reglas de seguridad.</span>
+          <span data-en>My research looks at what happens to learned robot behavior when safety rules change.</span>
+          <span data-zh>也研究安全規則改變後，學習型機器人的行為會受到什麼影響。</span>
+          <span data-es>Mi investigación estudia cómo cambia el comportamiento aprendido de un robot cuando cambian las reglas de seguridad.</span>
         </p>
         <div class="hero-links">
           <a href="https://github.com/ez945y" target="_blank" class="hero-link">
@@ -1454,12 +1533,14 @@
 <div class="view" id="view-about">
   <div class="col">
     <div class="about-view">
+      <div class="page-masthead">
       <h1 class="view-heading">
         <span data-en>About</span><span data-zh>關於</span><span data-es>Sobre mí</span>
       </h1>
       <div class="view-subhead">
         <span class="view-subhead-name">Chen Yi-Zhong</span>
         <span class="view-subhead-nick">Mike</span>
+      </div>
       </div>
 
       <div class="about-prose">
